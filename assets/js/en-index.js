@@ -55,6 +55,9 @@
           wheelMultiplier: 1,
           syncTouch: false,
           anchors: true,
+          // 頁面內可捲動的區塊（例如精品店門市資訊面板）還能捲時先捲自己，捲到底再接著捲整頁；
+          // 需要完全鎖住捲動的彈窗、抽屜仍用 data-lenis-prevent。
+          allowNestedScroll: true,
           prevent: (node) => node.hasAttribute("data-lenis-prevent"),
         });
         lenis.on("scroll", ScrollTrigger.update);
@@ -393,12 +396,12 @@
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
     const { gsap, CustomEase } = window;
     const background = header.querySelector(".site-header__background");
-    const brandText = header.querySelector(".site-header__brand-text");
     const logo = header.querySelector(".site-header__logo");
+    const scrollLogo = header.querySelector(".site-header__scroll-logo");
     const nav = header.querySelector(".site-header__nav > ul");
     const dropdown = header.querySelector(".site-header__dropdown");
-    const parts = [logo, nav, header.querySelector(".site-header__actions")].filter(Boolean);
-    const targets = [...parts, background, brandText].filter(Boolean);
+    const parts = [scrollLogo, nav, header.querySelector(".site-header__actions")].filter(Boolean);
+    const targets = [...parts, background, logo].filter(Boolean);
     let scrolled = null;
     let ticking = false;
     let timeline = null;
@@ -431,9 +434,9 @@
         return;
       }
       header.classList.add("has-header-motion");
-      const first = parts.map((part) => part.getBoundingClientRect());
-      const brandBottom = brandText.getBoundingClientRect().bottom;
       const backgroundFrom = background.getBoundingClientRect().height;
+      const logoRect = logo?.getBoundingClientRect();
+      const headerTop = background.getBoundingClientRect().top;
       const submenuFrom = dropdown && measureSubmenuTop();
       const spacingFrom = readSpacing();
       header.classList.add("is-measuring-spacing");
@@ -458,13 +461,29 @@
             force3D: true,
             x: end.left + end.width / 2 - (start.left + start.width / 2),
             y: end.top + end.height / 2 - (start.top + start.height / 2),
-            ...(part === logo
-              ? { scaleX: end.width / start.width, scaleY: end.height / start.height }
-              : {}),
           },
           0
         );
       });
+      if (logo && logoRect) {
+        timeline.to(
+          logo,
+          {
+            force3D: true,
+            y: headerTop - logoRect.bottom,
+            autoAlpha: 0,
+            duration: TRANSITION_DURATION / 2,
+          },
+          0
+        );
+      }
+      if (scrollLogo) {
+        timeline.to(
+          scrollLogo,
+          { autoAlpha: 1, duration: TRANSITION_DURATION / 2 },
+          TRANSITION_DURATION / 2
+        );
+      }
       const spacingChanged = SPACING.filter((name) => spacingFrom[name] !== spacingTo[name]);
       if (spacingChanged.length) {
         const pick = (values) =>
@@ -475,22 +494,6 @@
       if (dropdown) {
         timeline.fromTo(header, { [SUBMENU_TOP]: submenuFrom }, { [SUBMENU_TOP]: submenuTo }, 0);
       }
-      const navIndex = parts.indexOf(nav);
-      const navTravel = first[navIndex].top - last[navIndex].top;
-      const brandFadePortion = Math.max(
-        0.05,
-        Math.min(0.4, (first[navIndex].top - brandBottom - 8) / Math.max(1, navTravel))
-      );
-      timeline.to(
-        brandText,
-        {
-          autoAlpha: 0,
-          x: -16,
-          force3D: true,
-          duration: TRANSITION_DURATION * brandFadePortion,
-        },
-        0
-      );
       timeline.progress(scrolled ? 1 : 0).pause();
     };
     const sync = () => {
@@ -689,12 +692,57 @@
 })();
 (() => {
   "use strict";
+  const PP_VIDEO_STYLE = `
+    [aria-label="banner carousel"] { max-width: none !important; }
+    [aria-label="banner carousel"] section > section { padding-top: 56.25% !important; }
+  `;
+  const MOBILE_VIDEO = /\/Mobile_9x16\/(.+)_9x16\.mp4$/;
+  const isShown = (video, host) => {
+    const box = host.getBoundingClientRect();
+    const rect = video.getBoundingClientRect();
+    const center = rect.left + rect.width / 2;
+    return rect.width > 0 && center > box.left && center < box.right;
+  };
+  const useLandscapeVideos = (root, host) => {
+    for (const source of root.querySelectorAll("video source[src]")) {
+      const src = source.getAttribute("src");
+      if (!MOBILE_VIDEO.test(src)) continue;
+      const video = source.parentElement;
+      source.setAttribute("src", src.replace(MOBILE_VIDEO, "/Desktop_16x9/$1_16x9.mp4"));
+      video.load();
+      if (isShown(video, host)) video.play().catch(() => {});
+    }
+  };
+  const fitPatekVideo = () => {
+    const host = document.getElementById("PPiframe");
+    if (!host) return;
+    let tries = 0;
+    const timer = window.setInterval(() => {
+      const root = host.shadowRoot;
+      tries += 1;
+      if (root) {
+        const style = document.createElement("style");
+        style.textContent = PP_VIDEO_STYLE;
+        root.append(style);
+        useLandscapeVideos(root, host);
+        new MutationObserver(() => useLandscapeVideos(root, host)).observe(root, {
+          subtree: true,
+          childList: true,
+          attributes: true,
+          attributeFilter: ["src"],
+        });
+      }
+      if (root || tries >= 120) window.clearInterval(timer);
+    }, 250);
+  };
+  fitPatekVideo();
   const carousel = document.querySelector(".home-hero-swiper");
   if (!carousel || typeof window.Swiper !== "function") return;
   new window.Swiper(carousel, {
     loop: true,
+    // Mockup comment #41：輪播速度 2 秒。
     autoplay: {
-      delay: 5e3,
+      delay: 2e3,
     },
     a11y: {
       enabled: false,

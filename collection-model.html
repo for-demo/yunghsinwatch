@@ -14,33 +14,32 @@
     <link rel="stylesheet" href="./assets/css/collection-model.css" />
   </head>
   <body class="model-page min-h-screen overflow-x-clip bg-white type-body-base text-black">
-    <header class="site-header sticky top-0 z-40 text-white" data-site-header>
-      <div class="site-header__background absolute inset-0 bg-black" aria-hidden="true"></div>
+    <header class="site-header sticky top-0 z-40 text-brown-warm" data-site-header>
+      <div class="site-header__background absolute inset-0 bg-background" aria-hidden="true"></div>
       <div
         class="site-header__bar mx-auto flex h-[68px] w-full max-w-[86rem] items-center justify-between px-5 lg:h-[112px] lg:px-12"
       >
-        <a
-          class="site-header__brand flex min-w-0 items-center gap-4 lg:shrink-0 lg:gap-10"
-          href="./index.html"
-        >
+        <a class="site-header__brand flex shrink-0 items-center" href="./index.html">
           <img
-            class="site-header__logo h-11 w-[83px] shrink-0 lg:h-[74px] lg:w-[140px]"
-            src="./assets/images/logo-patek-philippe-light.svg"
+            class="site-header__logo h-11 w-[83px] shrink-0 lg:h-[76px] lg:w-[144px]"
+            src="./assets/images/logo-patek-philippe-dark.svg"
             alt="Patek Philippe"
           />
-          <span
-            class="site-header__brand-text flex min-w-0 flex-col justify-center text-center type-heading-brand-sm tracking-[1px] lg:type-heading-brand-lg lg:whitespace-nowrap xl:type-heading-md en:type-display-xs lg:en:type-display-sm xl:en:type-display-sm"
-          >
-            <span class="site-header__brand-line">永新鐘錶百達翡麗專賣店</span>
-            <span class="site-header__brand-line"></span>
-          </span>
+        </a>
+
+        <a class="site-header__scroll-logo shrink-0" href="./index.html" tabindex="-1">
+          <img
+            class="block h-14 w-[106px] max-w-none"
+            src="./assets/images/logo-patek-philippe-dark.svg"
+            alt="Patek Philippe"
+          />
         </a>
 
         <nav class="site-header__nav">
           <ul class="flex items-center justify-center">
             <li>
               <a
-                class="site-header__menu-link flex items-center gap-1.5 px-6 py-3 type-body-base tracking-[1.5px] whitespace-nowrap transition-colors hover:text-brand-gold en:type-label-nav-md"
+                class="site-header__menu-link flex items-center gap-1.5 px-6 py-3 type-body-base tracking-[1.5px] whitespace-nowrap transition-colors hover:text-brown-dark en:type-label-nav-md"
                 href="./collection.html"
               >
                 <span>時計系列</span>
@@ -48,11 +47,11 @@
             </li>
             <li class="site-header__dropdown relative">
               <button
-                class="site-header__menu-link flex cursor-pointer items-center gap-1.5 px-6 py-3 type-body-base tracking-[1.5px] whitespace-nowrap transition-colors hover:text-brand-gold en:type-label-nav-md"
+                class="site-header__menu-link flex cursor-pointer items-center gap-1.5 px-6 py-3 type-body-base tracking-[1.5px] whitespace-nowrap transition-colors hover:text-brown-dark en:type-label-nav-md"
                 type="button"
                 data-dropdown-toggle
               >
-                <span>品牌專賣店</span>
+                <span>專賣店</span>
                 <svg class="site-header__caret size-4 shrink-0" viewBox="0 0 24 24" fill="none">
                   <path
                     d="M3.89154 9.6416C3.55569 9.97745 3.55569 10.5225 3.89154 10.8584L11.3915 18.3584C11.7274 18.6942 12.2725 18.6942 12.6083 18.3584L20.1083 10.8584C20.4442 10.5225 20.4442 9.97745 20.1083 9.6416C19.7725 9.30575 19.2274 9.30575 18.8915 9.6416L11.9999 16.5332L5.10833 9.6416C4.77248 9.30575 4.22739 9.30575 3.89154 9.6416Z"
@@ -61,26 +60,26 @@
                 </svg>
               </button>
               <ul
-                class="site-header__submenu absolute left-1/2 z-10 min-w-full bg-[#303030]"
+                class="site-header__submenu absolute left-1/2 z-10 min-w-full border-t border-brown-warm bg-background"
                 id="site-header-submenu"
               >
                 <li>
                   <a
-                    class="block px-10 py-4 text-center type-body-base tracking-[1.5px] whitespace-nowrap transition-colors hover:bg-black/40 hover:text-brand-gold en:type-label-nav-md"
+                    class="block px-10 py-4 text-center type-body-base tracking-[1.5px] whitespace-nowrap transition-colors hover:bg-brown-light/16 hover:text-brown-dark en:type-label-nav-md"
                     href="./boutique.html"
                     >精品店</a
                   >
                 </li>
                 <li>
                   <a
-                    class="block px-10 py-4 text-center type-body-base tracking-[1.5px] whitespace-nowrap transition-colors hover:bg-black/40 hover:text-brand-gold en:type-label-nav-md"
+                    class="block px-10 py-4 text-center type-body-base tracking-[1.5px] whitespace-nowrap transition-colors hover:bg-brown-light/16 hover:text-brown-dark en:type-label-nav-md"
                     href="./team.html"
                     >我們的團隊</a
                   >
                 </li>
                 <li>
                   <a
-                    class="block px-10 py-4 text-center type-body-base tracking-[1.5px] whitespace-nowrap transition-colors hover:bg-black/40 hover:text-brand-gold en:type-label-nav-md"
+                    class="block px-10 py-4 text-center type-body-base tracking-[1.5px] whitespace-nowrap transition-colors hover:bg-brown-light/16 hover:text-brown-dark en:type-label-nav-md"
                     href="./about.html"
                     >關於永新</a
                   >
@@ -89,7 +88,7 @@
             </li>
             <li>
               <a
-                class="site-header__menu-link flex items-center gap-1.5 px-6 py-3 type-body-base tracking-[1.5px] whitespace-nowrap transition-colors hover:text-brand-gold en:type-label-nav-md"
+                class="site-header__menu-link flex items-center gap-1.5 px-6 py-3 type-body-base tracking-[1.5px] whitespace-nowrap transition-colors hover:text-brown-dark en:type-label-nav-md"
                 href="./service.html"
               >
                 <span>維修保養</span>
@@ -97,7 +96,7 @@
             </li>
             <li>
               <a
-                class="site-header__menu-link flex items-center gap-1.5 px-6 py-3 type-body-base tracking-[1.5px] whitespace-nowrap transition-colors hover:text-brand-gold en:type-label-nav-md"
+                class="site-header__menu-link flex items-center gap-1.5 px-6 py-3 type-body-base tracking-[1.5px] whitespace-nowrap transition-colors hover:text-brown-dark en:type-label-nav-md"
                 href="./contact.html"
               >
                 <span>聯絡我們</span>
@@ -109,7 +108,7 @@
         <div class="site-header__actions hidden shrink-0 items-center gap-10 lg:flex">
           <div class="flex items-center">
             <a
-              class="site-header__lang-link relative cursor-pointer px-6 py-3 type-body-base tracking-[1px] transition-colors hover:text-brand-gold"
+              class="site-header__lang-link relative cursor-pointer px-6 py-3 type-body-base tracking-[1px] transition-colors hover:text-brown-dark"
               href="./collection-model.html"
               aria-current="true"
             >
@@ -117,14 +116,14 @@
             </a>
             <span class="h-5 w-px shrink-0 bg-[#d4d4d4]"></span>
             <a
-              class="site-header__lang-link relative cursor-pointer px-6 py-3 type-label-lang-md tracking-[1.5px] transition-colors hover:text-brand-gold"
+              class="site-header__lang-link relative cursor-pointer px-6 py-3 type-label-lang-md tracking-[1.5px] transition-colors hover:text-brown-dark"
               href="./en/collection-model.html"
             >
               <span>EN</span>
             </a>
           </div>
           <button
-            class="site-header__cta flex cursor-pointer items-center justify-center border border-brand-gold bg-brand-gold px-4 py-[11px] text-center type-body-sm whitespace-nowrap text-black en:type-label-nav-sm"
+            class="site-header__cta flex cursor-pointer items-center justify-center border border-brown-warm bg-brown-warm px-4 py-[11px] text-center type-body-sm whitespace-nowrap text-white en:type-label-nav-sm"
             type="button"
             data-booking-open
           >
@@ -133,7 +132,7 @@
         </div>
 
         <button
-          class="flex cursor-pointer items-center p-2.5 transition-colors hover:text-brand-gold lg:hidden"
+          class="flex cursor-pointer items-center p-2.5 text-brown-dark lg:hidden"
           type="button"
           data-drawer-open
         >
@@ -155,14 +154,14 @@
       </div>
 
       <div
-        class="site-header__drawer fixed inset-0 z-50 flex flex-col bg-black text-white"
+        class="site-header__drawer fixed inset-0 z-50 flex flex-col bg-background text-brown-warm"
         id="site-header-drawer"
         data-header-drawer
         data-lenis-prevent
       >
         <div class="flex h-[68px] shrink-0 items-center justify-end px-5">
           <button
-            class="flex cursor-pointer items-center p-2.5 transition-colors hover:text-brand-gold"
+            class="flex cursor-pointer items-center p-2.5 text-brown-dark"
             type="button"
             data-drawer-close
           >
@@ -183,37 +182,35 @@
           <ul>
             <li>
               <a
-                class="flex h-[76px] items-center py-4 pr-5 pl-8 type-body-xl tracking-[1.5px] transition-colors hover:text-brand-gold en:type-label-nav-lg"
+                class="flex h-[76px] items-center py-4 pr-5 pl-8 type-body-xl tracking-[1.5px] transition-colors hover:text-brown-dark en:type-label-nav-lg"
                 href="./collection.html"
               >
                 <span>時計系列</span>
               </a>
             </li>
             <li class="site-header__accordion" data-accordion>
-              <div
-                class="flex h-[76px] items-center py-4 pr-5 pl-8 type-body-xl tracking-[1.5px] en:type-label-nav-lg"
+              <button
+                class="flex h-[76px] w-full cursor-pointer items-center py-4 pr-5 pl-8 text-left type-body-xl tracking-[1.5px] transition-colors hover:text-brown-dark en:type-label-nav-lg"
+                type="button"
+                aria-expanded="false"
+                aria-controls="site-header-drawer-submenu"
+                data-accordion-toggle
               >
-                <a class="flex-1 transition-colors hover:text-brand-gold" href="#">
-                  <span>品牌專賣店</span>
-                </a>
-                <button
-                  class="flex cursor-pointer items-center p-2.5 transition-colors hover:text-brand-gold"
-                  type="button"
-                  data-accordion-toggle
-                >
+                <span class="flex-1">專賣店</span>
+                <span class="flex items-center p-2.5">
                   <svg class="site-header__caret size-6 shrink-0" viewBox="0 0 24 24" fill="none">
                     <path
                       d="M3.89154 9.6416C3.55569 9.97745 3.55569 10.5225 3.89154 10.8584L11.3915 18.3584C11.7274 18.6942 12.2725 18.6942 12.6083 18.3584L20.1083 10.8584C20.4442 10.5225 20.4442 9.97745 20.1083 9.6416C19.7725 9.30575 19.2274 9.30575 18.8915 9.6416L11.9999 16.5332L5.10833 9.6416C4.77248 9.30575 4.22739 9.30575 3.89154 9.6416Z"
                       fill="currentColor"
                     />
                   </svg>
-                </button>
-              </div>
+                </span>
+              </button>
               <div class="site-header__accordion-panel" id="site-header-drawer-submenu">
-                <ul class="bg-[#333333]">
+                <ul class="bg-brown-light/16">
                   <li>
                     <a
-                      class="flex h-[76px] items-center py-4 pr-5 pl-14 type-body-xl tracking-[1.5px] transition-colors hover:text-brand-gold en:type-label-nav-lg"
+                      class="flex h-[76px] items-center py-4 pr-5 pl-14 type-body-xl tracking-[1.5px] transition-colors hover:text-brown-dark en:type-label-nav-lg"
                       href="./boutique.html"
                     >
                       <span>精品店</span>
@@ -221,7 +218,7 @@
                   </li>
                   <li>
                     <a
-                      class="flex h-[76px] items-center py-4 pr-5 pl-14 type-body-xl tracking-[1.5px] transition-colors hover:text-brand-gold en:type-label-nav-lg"
+                      class="flex h-[76px] items-center py-4 pr-5 pl-14 type-body-xl tracking-[1.5px] transition-colors hover:text-brown-dark en:type-label-nav-lg"
                       href="./team.html"
                     >
                       <span>我們的團隊</span>
@@ -229,7 +226,7 @@
                   </li>
                   <li>
                     <a
-                      class="flex h-[76px] items-center py-4 pr-5 pl-14 type-body-xl tracking-[1.5px] transition-colors hover:text-brand-gold en:type-label-nav-lg"
+                      class="flex h-[76px] items-center py-4 pr-5 pl-14 type-body-xl tracking-[1.5px] transition-colors hover:text-brown-dark en:type-label-nav-lg"
                       href="./about.html"
                     >
                       <span>關於永新</span>
@@ -240,7 +237,7 @@
             </li>
             <li>
               <a
-                class="flex h-[76px] items-center py-4 pr-5 pl-8 type-body-xl tracking-[1.5px] transition-colors hover:text-brand-gold en:type-label-nav-lg"
+                class="flex h-[76px] items-center py-4 pr-5 pl-8 type-body-xl tracking-[1.5px] transition-colors hover:text-brown-dark en:type-label-nav-lg"
                 href="./service.html"
               >
                 <span>維修保養</span>
@@ -248,7 +245,7 @@
             </li>
             <li>
               <a
-                class="flex h-[76px] items-center py-4 pr-5 pl-8 type-body-xl tracking-[1.5px] transition-colors hover:text-brand-gold en:type-label-nav-lg"
+                class="flex h-[76px] items-center py-4 pr-5 pl-8 type-body-xl tracking-[1.5px] transition-colors hover:text-brown-dark en:type-label-nav-lg"
                 href="./contact.html"
               >
                 <span>聯絡我們</span>
@@ -260,7 +257,7 @@
         <div class="flex flex-1 items-end justify-between px-5 py-8">
           <div class="flex items-center gap-2">
             <a
-              class="site-header__lang-link relative cursor-pointer px-6 py-3 type-body-base tracking-[1px] transition-colors hover:text-brand-gold"
+              class="site-header__lang-link relative cursor-pointer px-6 py-3 type-body-base tracking-[1px] transition-colors hover:text-brown-dark"
               href="./collection-model.html"
               aria-current="true"
             >
@@ -268,14 +265,14 @@
             </a>
             <span class="h-5 w-px shrink-0 bg-[#d4d4d4]"></span>
             <a
-              class="site-header__lang-link relative cursor-pointer px-6 py-3 type-label-lang-md tracking-[1.5px] transition-colors hover:text-brand-gold"
+              class="site-header__lang-link relative cursor-pointer px-6 py-3 type-label-lang-md tracking-[1.5px] transition-colors hover:text-brown-dark"
               href="./en/collection-model.html"
             >
               <span>EN</span>
             </a>
           </div>
           <button
-            class="site-header__cta flex w-40 cursor-pointer items-center justify-center border border-brand-gold bg-brand-gold px-2 py-3 text-center type-body-sm whitespace-nowrap text-black en:type-label-nav-sm"
+            class="site-header__cta flex w-40 cursor-pointer items-center justify-center border border-brand-gold bg-brown-warm px-2 py-3 text-center type-body-sm whitespace-nowrap text-white en:type-label-nav-sm"
             type="button"
             data-booking-open
           >
@@ -997,7 +994,6 @@
             <p class="model-info__reference text-brown-dark">5204G-010</p>
             <h1 class="model-info__name">
               <span class="font-display">GOLDEN ELLIPSE</span>
-              <span class="font-heading"> 腕錶</span>
             </h1>
             <p class="model-info__price text-brown-dark">NT$ 100,000</p>
           </div>
@@ -1079,28 +1075,28 @@
             <img src="./assets/images/collection/series/5738-1r-001.png" alt="" />
             <div class="model-watch-card__text">
               <p class="model-watch-card__reference text-brown-dark">5738/1R-001</p>
-              <p class="model-watch-card__name">GOLDEN ELLIPSE 腕錶</p>
+              <p class="model-watch-card__name">GOLDEN ELLIPSE</p>
             </div>
           </a>
           <a class="model-watch-card" href="./collection-model.html" data-reveal-media>
             <img src="./assets/images/collection/series/5738r-001.png" alt="" />
             <div class="model-watch-card__text">
               <p class="model-watch-card__reference text-brown-dark">5738R/001</p>
-              <p class="model-watch-card__name">GOLDEN ELLIPSE 腕錶</p>
+              <p class="model-watch-card__name">GOLDEN ELLIPSE</p>
             </div>
           </a>
           <a class="model-watch-card" href="./collection-model.html" data-reveal-media>
             <img src="./assets/images/collection/series/5738-51g-001.png" alt="" />
             <div class="model-watch-card__text">
               <p class="model-watch-card__reference text-brown-dark">5738/51G-001</p>
-              <p class="model-watch-card__name">GOLDEN ELLIPSE 腕錶</p>
+              <p class="model-watch-card__name">GOLDEN ELLIPSE</p>
             </div>
           </a>
           <a class="model-watch-card" href="./collection-model.html" data-reveal-media>
             <img src="./assets/images/collection/series/5738p-001.png" alt="" />
             <div class="model-watch-card__text">
               <p class="model-watch-card__reference text-brown-dark">5738P-001</p>
-              <p class="model-watch-card__name">GOLDEN ELLIPSE 腕錶</p>
+              <p class="model-watch-card__name">GOLDEN ELLIPSE</p>
             </div>
           </a>
         </div>
@@ -1109,79 +1105,58 @@
 
     <footer class="site-footer bg-[#2a221b] text-white">
       <div
-        class="mx-auto flex w-full max-w-[1280px] flex-col items-center gap-8 px-5 pt-8 pb-6 sm:px-12 lg:gap-10 xl:px-12 2xl:flex-row 2xl:justify-between 2xl:px-0"
+        class="mx-auto flex w-full max-w-[1280px] flex-col items-center gap-8 px-5 pt-8 pb-6 sm:px-12 lg:gap-10 xl:gap-8 2xl:px-0"
       >
+        <address
+          class="flex flex-col items-center gap-2 not-italic xl:flex-row xl:gap-8 2xl:gap-12"
+        >
+          <p class="flex items-center justify-center gap-3 text-white">
+            <svg class="block size-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M12.0042 1.25C15.9847 1.25269 20.04 3.60012 21.1116 8.33399C22.3545 13.8242 18.9275 18.3845 16.1195 21.0811C13.8181 23.3008 10.1795 23.2986 7.87043 21.0811L7.86945 21.0801C5.07171 18.3837 1.64629 13.8137 2.88899 8.32422V8.32324C3.96606 3.58946 8.02373 1.24734 12.0042 1.25ZM12.0032 2.75C8.58693 2.7477 5.24461 4.72966 4.3509 8.6543L4.35188 8.65528C3.29471 13.3252 6.18754 17.3754 8.90949 19.999C10.64 21.661 13.3607 21.6588 15.0794 20L15.0804 19.999C17.8123 17.3757 20.7056 13.3357 19.6488 8.66602C18.7602 4.74016 15.4202 2.75231 12.0032 2.75ZM14.3704 10.3096C14.3702 9.00096 13.3089 7.94059 12.0003 7.94043C10.6915 7.94043 9.63043 9.00086 9.6302 10.3096C9.6302 11.6185 10.6914 12.6797 12.0003 12.6797C13.3091 12.6795 14.3704 11.6184 14.3704 10.3096ZM15.8704 10.3096C15.8704 12.4468 14.1375 14.1795 12.0003 14.1797C9.86297 14.1797 8.1302 12.4469 8.1302 10.3096C8.13043 8.17243 9.86312 6.44043 12.0003 6.44043C14.1374 6.44059 15.8702 8.17253 15.8704 10.3096Z"
+                fill="currentColor"
+              />
+            </svg>
+            <span
+              class="max-w-[18.5rem] text-center type-body-sm sm:max-w-none sm:whitespace-nowrap en:type-label-nav-sm"
+              >台北市士林區忠誠路一段 82 號 (第一銀行旁)</span
+            >
+          </p>
+          <p
+            class="flex items-center justify-center gap-3 type-label-nav-sm tracking-[1px] text-white"
+          >
+            <svg class="block size-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M1.4646 6.64923C1.4646 5.89689 1.59804 5.16793 1.86942 4.48826H1.86847C2.14389 3.78839 2.57614 3.15402 3.16333 2.59716C3.90143 1.8706 4.76527 1.46504 5.71765 1.465C6.09497 1.465 6.47918 1.54557 6.82972 1.71382L6.82876 1.71478C7.18643 1.88171 7.5125 2.13543 7.76665 2.49955H7.76761L10.0377 5.69986C10.2407 5.9818 10.4 6.25794 10.5143 6.53726H10.5133C10.6277 6.80718 10.7057 7.10852 10.7057 7.4139C10.7056 7.78902 10.5966 8.14707 10.4042 8.47046C10.2358 8.76849 10.0047 9.05659 9.73622 9.32509L9.73526 9.32414L9.0663 10.0209C9.07144 10.033 9.07637 10.0491 9.08353 10.0668C9.2286 10.3254 9.49098 10.6946 9.89509 11.1722H9.89413C10.3262 11.6713 10.7853 12.1763 11.2799 12.6804H11.279C11.7985 13.1901 12.2912 13.6528 12.7882 14.0748L13.1327 14.3562C13.4509 14.6048 13.7096 14.7744 13.9098 14.8816C13.9248 14.8882 13.9391 14.8934 13.951 14.8988L14.6257 14.2337L14.8353 14.0346C15.0361 13.8547 15.2478 13.698 15.4688 13.5772L15.5923 13.5064C15.8843 13.3515 16.2003 13.2643 16.5465 13.2642C16.8404 13.2642 17.1313 13.3267 17.4231 13.4461C17.631 13.5311 17.8353 13.6404 18.0394 13.7676L18.2442 13.9007L18.25 13.9054L18.2557 13.9093L21.4924 16.2071C21.7981 16.4187 22.0466 16.6802 22.2178 17.0014L22.2858 17.1431L22.2915 17.1546L22.2963 17.166C22.4211 17.4781 22.5049 17.8166 22.5049 18.2035C22.5049 18.6664 22.4022 19.1361 22.1901 19.5854C21.9943 19.9999 21.7389 20.3943 21.4034 20.7645V20.7654C20.8585 21.366 20.241 21.8169 19.5305 22.1082L19.5295 22.1072C18.8499 22.3897 18.1183 22.535 17.3408 22.535C16.2251 22.535 15.0588 22.2723 13.8582 21.7608C12.6749 21.2566 11.4993 20.5811 10.342 19.7386L10.3411 19.7376C9.1838 18.8923 8.0878 17.9566 7.04313 16.922L7.03835 16.9172C6.00385 15.8727 5.06741 14.7762 4.23138 13.6279L4.22946 13.625C3.40002 12.4719 2.7236 11.3074 2.22831 10.1414L2.22735 10.1386C1.72616 8.94807 1.46461 7.78292 1.4646 6.64923ZM2.9346 6.64923C2.93461 7.55308 3.14278 8.52347 3.58155 9.56627C4.02655 10.6139 4.64352 11.6828 5.42001 12.7627C6.20947 13.8471 7.09534 14.8855 8.07769 15.8779L8.45188 16.2425C9.33147 17.0824 10.2478 17.8491 11.2072 18.5499C12.2843 19.3341 13.3636 19.9523 14.4343 20.4085C15.4874 20.8571 16.4575 21.065 17.3408 21.065C17.9333 21.065 18.4738 20.9554 18.9687 20.7492L18.9725 20.7473C19.4576 20.5485 19.8988 20.2347 20.3143 19.7768C20.5469 19.52 20.7234 19.2485 20.8608 18.9576C20.9817 18.7015 21.0349 18.446 21.0349 18.2035C21.0349 18.0467 21.003 17.8996 20.9364 17.7288C20.8906 17.628 20.8127 17.5243 20.6559 17.4158L20.6492 17.4111L17.4174 15.117L17.2614 15.0146C17.1117 14.9214 16.9816 14.8542 16.8661 14.807C16.7268 14.75 16.6249 14.7342 16.5465 14.7342C16.4524 14.7343 16.3579 14.7571 16.2335 14.8328L16.2125 14.8453L16.1914 14.8567C16.0561 14.9273 15.8802 15.0579 15.665 15.273L15.6622 15.2769H15.6612L14.9166 16.0119C14.679 16.2478 14.369 16.3908 13.9988 16.3909C13.8537 16.3909 13.6813 16.3744 13.4954 16.3047L13.4801 16.298L13.4639 16.2913C13.4196 16.2723 13.3786 16.2538 13.3519 16.2416C13.3202 16.227 13.309 16.2225 13.304 16.2205L13.2677 16.2061L13.2332 16.187C12.836 15.9767 12.3699 15.6468 11.8388 15.1974L11.8379 15.1965C11.2994 14.7393 10.7757 14.245 10.2406 13.7198L10.2348 13.715L10.23 13.7102C9.70741 13.1775 9.22664 12.6464 8.77823 12.1282L8.77249 12.1215C8.32847 11.5968 7.98825 11.1313 7.77718 10.7444L7.7456 10.6869L7.7255 10.6257C7.72549 10.6257 7.72292 10.6185 7.71019 10.5884C7.6984 10.5605 7.6767 10.5115 7.65563 10.4553L7.64128 10.4161L7.63075 10.375C7.59911 10.2484 7.58003 10.119 7.58003 9.97109C7.5801 9.64051 7.69182 9.32476 7.94179 9.06957L8.68636 8.29533L8.6921 8.29054L8.69689 8.28576C8.89878 8.08386 9.03928 7.90068 9.12564 7.74791L9.13712 7.72685C9.21123 7.60505 9.23564 7.50105 9.23569 7.4139C9.23569 7.35099 9.21761 7.24452 9.15817 7.10574L9.15339 7.09425C9.09127 6.94242 8.995 6.76729 8.84522 6.55927L8.84235 6.55545L6.56845 3.35035L6.56366 3.34365C6.46815 3.2057 6.34927 3.11129 6.20382 3.0441L6.19329 3.03931C6.05384 2.9724 5.88909 2.935 5.71765 2.935C5.21973 2.93504 4.71122 3.13697 4.19501 3.64511L4.18927 3.65086L4.18353 3.65564C3.73788 4.07607 3.42925 4.53605 3.23606 5.02707L3.23511 5.03089C3.03694 5.52632 2.9346 6.06995 2.9346 6.64923Z"
+                fill="currentColor"
+              />
+            </svg>
+            <span>02-2833-1859</span>
+          </p>
+          <a
+            class="flex items-center justify-center gap-3 type-label-nav-sm tracking-[1px] text-white transition-colors hover:text-brand-gold focus-visible:text-brand-gold focus-visible:outline-none"
+            href="mailto:YH@patekboutiquebyyunghsin.com"
+          >
+            <svg class="block size-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M21.25 8.5C21.25 6.89295 20.7942 5.86869 20.1143 5.2373C19.4242 4.59664 18.385 4.25 17 4.25H7C5.61505 4.25 4.57576 4.59664 3.88574 5.2373C3.20579 5.86869 2.75 6.89295 2.75 8.5V15.5C2.75 17.107 3.20579 18.1313 3.88574 18.7627C4.57576 19.4034 5.61505 19.75 7 19.75H17C18.385 19.75 19.4242 19.4034 20.1143 18.7627C20.7942 18.1313 21.25 17.107 21.25 15.5V8.5ZM22.75 15.5C22.75 17.3929 22.2057 18.8687 21.1357 19.8623C20.0758 20.8466 18.615 21.25 17 21.25H7C5.38503 21.25 3.92424 20.8466 2.86426 19.8623C1.79429 18.8687 1.25 17.3929 1.25 15.5V8.5C1.25 6.60712 1.79429 5.13131 2.86426 4.1377C3.92424 3.15342 5.38503 2.75 7 2.75H17C18.615 2.75 20.0758 3.15342 21.1357 4.1377C22.2057 5.13131 22.75 6.60712 22.75 8.5V15.5Z"
+                fill="currentColor"
+              />
+              <path
+                d="M16.5322 8.41406C16.8559 8.15568 17.3275 8.20862 17.5859 8.53223C17.8443 8.85587 17.7914 9.32747 17.4678 9.58594L14.3379 12.0859L14.3369 12.0869C13.0336 13.1243 10.9567 13.1242 9.65332 12.0869L9.65137 12.085L6.53125 9.58496C6.20802 9.32595 6.15603 8.85449 6.41504 8.53125C6.67405 8.20802 7.14551 8.15603 7.46875 8.41504L10.5869 10.9131C11.3435 11.5154 12.6467 11.5154 13.4033 10.9131L16.5322 8.41406Z"
+                fill="currentColor"
+              />
+            </svg>
+            <span>YH@patekboutiquebyyunghsin.com</span>
+          </a>
+        </address>
+
         <div
-          class="flex w-full flex-col items-center gap-10 lg:w-auto lg:flex-row lg:gap-5 xl:gap-14"
+          class="relative flex w-full flex-col items-center gap-6 lg:gap-4 2xl:flex-row 2xl:justify-center"
         >
           <div
-            class="flex w-[398.24px] max-w-full shrink-0 items-center justify-center gap-4 2xl:w-auto"
+            class="flex items-center gap-10 lg:gap-6 2xl:absolute 2xl:top-0 2xl:right-0 2xl:gap-12"
           >
-            <img
-              class="h-16 w-[120px] lg:h-[74px] lg:w-[140px]"
-              src="./assets/images/logo-patek-philippe-light.svg"
-              alt="Patek Philippe"
-            />
-            <img class="size-3 shrink-0" src="./assets/icons/footer-x.svg" alt="" />
-            <a
-              class="shrink-0 transition-opacity hover:opacity-80 focus-visible:opacity-80 focus-visible:outline-none"
-              href="https://www.yunghsinwatch.com/"
-              target="_blank"
-              rel="noopener"
-            >
-              <img
-                class="block h-[76px] w-40 lg:h-[84px] lg:w-44"
-                src="./assets/images/logo-yh-light.svg"
-                alt="永新鐘錶"
-              />
-            </a>
-          </div>
-
-          <address class="flex flex-col items-center gap-2 not-italic lg:items-start">
-            <p class="flex items-center justify-center gap-3 text-white">
-              <svg class="block size-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path
-                  d="M12.0042 1.25C15.9847 1.25269 20.04 3.60012 21.1116 8.33399C22.3545 13.8242 18.9275 18.3845 16.1195 21.0811C13.8181 23.3008 10.1795 23.2986 7.87043 21.0811L7.86945 21.0801C5.07171 18.3837 1.64629 13.8137 2.88899 8.32422V8.32324C3.96606 3.58946 8.02373 1.24734 12.0042 1.25ZM12.0032 2.75C8.58693 2.7477 5.24461 4.72966 4.3509 8.6543L4.35188 8.65528C3.29471 13.3252 6.18754 17.3754 8.90949 19.999C10.64 21.661 13.3607 21.6588 15.0794 20L15.0804 19.999C17.8123 17.3757 20.7056 13.3357 19.6488 8.66602C18.7602 4.74016 15.4202 2.75231 12.0032 2.75ZM14.3704 10.3096C14.3702 9.00096 13.3089 7.94059 12.0003 7.94043C10.6915 7.94043 9.63043 9.00086 9.6302 10.3096C9.6302 11.6185 10.6914 12.6797 12.0003 12.6797C13.3091 12.6795 14.3704 11.6184 14.3704 10.3096ZM15.8704 10.3096C15.8704 12.4468 14.1375 14.1795 12.0003 14.1797C9.86297 14.1797 8.1302 12.4469 8.1302 10.3096C8.13043 8.17243 9.86312 6.44043 12.0003 6.44043C14.1374 6.44059 15.8702 8.17253 15.8704 10.3096Z"
-                  fill="currentColor"
-                />
-              </svg>
-              <span
-                class="max-w-[18.5rem] text-center type-body-sm sm:max-w-none sm:whitespace-nowrap lg:text-left en:type-label-nav-sm lg:en:max-w-[21rem] lg:en:whitespace-normal xl:en:max-w-none xl:en:whitespace-nowrap 2xl:en:max-w-[18.5rem] 2xl:en:whitespace-normal"
-                >台北市士林區忠誠路一段 82 號 (第一銀行旁)</span
-              >
-            </p>
-            <p
-              class="flex items-center justify-center gap-3 type-label-nav-sm tracking-[1px] text-white"
-            >
-              <svg class="block size-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path
-                  d="M1.4646 6.64923C1.4646 5.89689 1.59804 5.16793 1.86942 4.48826H1.86847C2.14389 3.78839 2.57614 3.15402 3.16333 2.59716C3.90143 1.8706 4.76527 1.46504 5.71765 1.465C6.09497 1.465 6.47918 1.54557 6.82972 1.71382L6.82876 1.71478C7.18643 1.88171 7.5125 2.13543 7.76665 2.49955H7.76761L10.0377 5.69986C10.2407 5.9818 10.4 6.25794 10.5143 6.53726H10.5133C10.6277 6.80718 10.7057 7.10852 10.7057 7.4139C10.7056 7.78902 10.5966 8.14707 10.4042 8.47046C10.2358 8.76849 10.0047 9.05659 9.73622 9.32509L9.73526 9.32414L9.0663 10.0209C9.07144 10.033 9.07637 10.0491 9.08353 10.0668C9.2286 10.3254 9.49098 10.6946 9.89509 11.1722H9.89413C10.3262 11.6713 10.7853 12.1763 11.2799 12.6804H11.279C11.7985 13.1901 12.2912 13.6528 12.7882 14.0748L13.1327 14.3562C13.4509 14.6048 13.7096 14.7744 13.9098 14.8816C13.9248 14.8882 13.9391 14.8934 13.951 14.8988L14.6257 14.2337L14.8353 14.0346C15.0361 13.8547 15.2478 13.698 15.4688 13.5772L15.5923 13.5064C15.8843 13.3515 16.2003 13.2643 16.5465 13.2642C16.8404 13.2642 17.1313 13.3267 17.4231 13.4461C17.631 13.5311 17.8353 13.6404 18.0394 13.7676L18.2442 13.9007L18.25 13.9054L18.2557 13.9093L21.4924 16.2071C21.7981 16.4187 22.0466 16.6802 22.2178 17.0014L22.2858 17.1431L22.2915 17.1546L22.2963 17.166C22.4211 17.4781 22.5049 17.8166 22.5049 18.2035C22.5049 18.6664 22.4022 19.1361 22.1901 19.5854C21.9943 19.9999 21.7389 20.3943 21.4034 20.7645V20.7654C20.8585 21.366 20.241 21.8169 19.5305 22.1082L19.5295 22.1072C18.8499 22.3897 18.1183 22.535 17.3408 22.535C16.2251 22.535 15.0588 22.2723 13.8582 21.7608C12.6749 21.2566 11.4993 20.5811 10.342 19.7386L10.3411 19.7376C9.1838 18.8923 8.0878 17.9566 7.04313 16.922L7.03835 16.9172C6.00385 15.8727 5.06741 14.7762 4.23138 13.6279L4.22946 13.625C3.40002 12.4719 2.7236 11.3074 2.22831 10.1414L2.22735 10.1386C1.72616 8.94807 1.46461 7.78292 1.4646 6.64923ZM2.9346 6.64923C2.93461 7.55308 3.14278 8.52347 3.58155 9.56627C4.02655 10.6139 4.64352 11.6828 5.42001 12.7627C6.20947 13.8471 7.09534 14.8855 8.07769 15.8779L8.45188 16.2425C9.33147 17.0824 10.2478 17.8491 11.2072 18.5499C12.2843 19.3341 13.3636 19.9523 14.4343 20.4085C15.4874 20.8571 16.4575 21.065 17.3408 21.065C17.9333 21.065 18.4738 20.9554 18.9687 20.7492L18.9725 20.7473C19.4576 20.5485 19.8988 20.2347 20.3143 19.7768C20.5469 19.52 20.7234 19.2485 20.8608 18.9576C20.9817 18.7015 21.0349 18.446 21.0349 18.2035C21.0349 18.0467 21.003 17.8996 20.9364 17.7288C20.8906 17.628 20.8127 17.5243 20.6559 17.4158L20.6492 17.4111L17.4174 15.117L17.2614 15.0146C17.1117 14.9214 16.9816 14.8542 16.8661 14.807C16.7268 14.75 16.6249 14.7342 16.5465 14.7342C16.4524 14.7343 16.3579 14.7571 16.2335 14.8328L16.2125 14.8453L16.1914 14.8567C16.0561 14.9273 15.8802 15.0579 15.665 15.273L15.6622 15.2769H15.6612L14.9166 16.0119C14.679 16.2478 14.369 16.3908 13.9988 16.3909C13.8537 16.3909 13.6813 16.3744 13.4954 16.3047L13.4801 16.298L13.4639 16.2913C13.4196 16.2723 13.3786 16.2538 13.3519 16.2416C13.3202 16.227 13.309 16.2225 13.304 16.2205L13.2677 16.2061L13.2332 16.187C12.836 15.9767 12.3699 15.6468 11.8388 15.1974L11.8379 15.1965C11.2994 14.7393 10.7757 14.245 10.2406 13.7198L10.2348 13.715L10.23 13.7102C9.70741 13.1775 9.22664 12.6464 8.77823 12.1282L8.77249 12.1215C8.32847 11.5968 7.98825 11.1313 7.77718 10.7444L7.7456 10.6869L7.7255 10.6257C7.72549 10.6257 7.72292 10.6185 7.71019 10.5884C7.6984 10.5605 7.6767 10.5115 7.65563 10.4553L7.64128 10.4161L7.63075 10.375C7.59911 10.2484 7.58003 10.119 7.58003 9.97109C7.5801 9.64051 7.69182 9.32476 7.94179 9.06957L8.68636 8.29533L8.6921 8.29054L8.69689 8.28576C8.89878 8.08386 9.03928 7.90068 9.12564 7.74791L9.13712 7.72685C9.21123 7.60505 9.23564 7.50105 9.23569 7.4139C9.23569 7.35099 9.21761 7.24452 9.15817 7.10574L9.15339 7.09425C9.09127 6.94242 8.995 6.76729 8.84522 6.55927L8.84235 6.55545L6.56845 3.35035L6.56366 3.34365C6.46815 3.2057 6.34927 3.11129 6.20382 3.0441L6.19329 3.03931C6.05384 2.9724 5.88909 2.935 5.71765 2.935C5.21973 2.93504 4.71122 3.13697 4.19501 3.64511L4.18927 3.65086L4.18353 3.65564C3.73788 4.07607 3.42925 4.53605 3.23606 5.02707L3.23511 5.03089C3.03694 5.52632 2.9346 6.06995 2.9346 6.64923Z"
-                  fill="currentColor"
-                />
-              </svg>
-              <span>02-2833-1859</span>
-            </p>
-            <a
-              class="flex items-center justify-center gap-3 type-label-nav-sm tracking-[1px] text-white transition-colors hover:text-brand-gold focus-visible:text-brand-gold focus-visible:outline-none"
-              href="mailto:yung.hsin@xuite.net"
-            >
-              <svg class="block size-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path
-                  d="M21.25 8.5C21.25 6.89295 20.7942 5.86869 20.1143 5.2373C19.4242 4.59664 18.385 4.25 17 4.25H7C5.61505 4.25 4.57576 4.59664 3.88574 5.2373C3.20579 5.86869 2.75 6.89295 2.75 8.5V15.5C2.75 17.107 3.20579 18.1313 3.88574 18.7627C4.57576 19.4034 5.61505 19.75 7 19.75H17C18.385 19.75 19.4242 19.4034 20.1143 18.7627C20.7942 18.1313 21.25 17.107 21.25 15.5V8.5ZM22.75 15.5C22.75 17.3929 22.2057 18.8687 21.1357 19.8623C20.0758 20.8466 18.615 21.25 17 21.25H7C5.38503 21.25 3.92424 20.8466 2.86426 19.8623C1.79429 18.8687 1.25 17.3929 1.25 15.5V8.5C1.25 6.60712 1.79429 5.13131 2.86426 4.1377C3.92424 3.15342 5.38503 2.75 7 2.75H17C18.615 2.75 20.0758 3.15342 21.1357 4.1377C22.2057 5.13131 22.75 6.60712 22.75 8.5V15.5Z"
-                  fill="currentColor"
-                />
-                <path
-                  d="M16.5322 8.41406C16.8559 8.15568 17.3275 8.20862 17.5859 8.53223C17.8443 8.85587 17.7914 9.32747 17.4678 9.58594L14.3379 12.0859L14.3369 12.0869C13.0336 13.1243 10.9567 13.1242 9.65332 12.0869L9.65137 12.085L6.53125 9.58496C6.20802 9.32595 6.15603 8.85449 6.41504 8.53125C6.67405 8.20802 7.14551 8.15603 7.46875 8.41504L10.5869 10.9131C11.3435 11.5154 12.6467 11.5154 13.4033 10.9131L16.5322 8.41406Z"
-                  fill="currentColor"
-                />
-              </svg>
-              <span>yung.hsin@xuite.net</span>
-            </a>
-          </address>
-        </div>
-
-        <div class="flex shrink-0 flex-col items-center gap-6 lg:gap-4 2xl:items-end">
-          <div class="flex items-center gap-10 lg:gap-6">
             <a
               class="text-white transition-colors hover:text-brand-gold focus-visible:text-brand-gold focus-visible:outline-none"
               href="https://www.instagram.com/yung_hsin_watch/"
@@ -1223,7 +1198,7 @@
           </div>
 
           <nav>
-            <ul class="flex items-center gap-3 type-body-sm tracking-[1px]">
+            <ul class="flex items-center gap-3 type-body-sm tracking-[1px] en:font-label">
               <li>
                 <a
                   class="transition-colors hover:text-brand-gold focus-visible:text-brand-gold focus-visible:outline-none"
